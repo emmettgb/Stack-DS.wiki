@@ -1,4 +1,2 @@
-**Version 0.0.2_____________** \
-Enabled Debug by Default for Alpha 0.0.2, Added df refresh function, Added DataFrame Filemenu, Added Image Renderer, and CSV export, Added global CSS, Added Notebook ID updater\
-**Version 0.0.1_____________ Init**\
-Application uploaded
+### Stack DS Wiki \
+![](http://stackds.emmettboudreau.com/images/favicon.png)
